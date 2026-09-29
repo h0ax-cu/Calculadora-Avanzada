@@ -2,7 +2,9 @@
 
 Una calculadora avanzada de línea de comandos (consola) desarrollada en **C++**. Este proyecto está diseñado para ofrecer una suite completa de funciones matemáticas, desde operaciones aritméticas básicas hasta cálculos algebraicos y trigonométricos avanzados, todo concentrado en una arquitectura limpia y eficiente dentro de un único archivo fuente (`main.cpp`).
 
-Desarrollado por **h0ax**.
+Desarrollado por **Z3r0X**.
+
+Tambien les dejo el codigo para hacerla en Linux ya que el main.cpp es para Windows.
 
 ---
 
